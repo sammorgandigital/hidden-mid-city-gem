@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hidden Mid-City Gem | Private Pool & Hot Tub in Los Angeles</title>
+<meta name="description" content="Rent a vintage mid-century freeform pool with hot tub, fire pit lounge and tree swing in Mid-City Los Angeles. $62 per hour, up to 30 guests, rated 5.0.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<style>
+:root{
+  --night:#0b1a29;
+  --night-2:#12283b;
+  --aqua:#33c9c1;
+  --aqua-deep:#1a9c98;
+  --aqua-soft:#d9f5f2;
+  --amber:#f2b45a;
+  --amber-deep:#d98e2b;
+  --terra:#c4623a;
+  --leaf:#2f5b3b;
+  --sand:#f4ede1;
+  --deck:#e6dccb;
+  --ink:#16222e;
+  --muted:#5d6b77;
+  --white:#fff;
+  --radius:22px;
+  --shadow-far:0 30px 60px -20px rgba(11,26,41,.35);
+  --shadow-mid:0 14px 30px -12px rgba(11,26,41,.30);
+  --shadow-close:0 6px 14px -4px rgba(11,26,41,.28);
+  --ease:cubic-bezier(.22,.8,.26,1);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+  --swimply:'https://swimply.com/pooldetails/25390';
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua-deep);margin-bottom:.9rem}
+.eyebrow i{font-size:.9rem}
+.lead{color:var(--muted);font-size:1.08rem;max-width:56ch}
+section{position:relative}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease),color .35s var(--ease);white-space:nowrap}
+.btn-amber{background:var(--amber);color:var(--night);box-shadow:0 8px 20px -8px rgba(242,180,90,.8)}
+.btn-amber:hover{background:#ffc571;transform:translateY(-3px);box-shadow:0 14px 26px -10px rgba(242,180,90,.9)}
+.btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff;transform:translateY(-3px)}
+.btn-dark{background:var(--night);color:#fff}
+.btn-dark:hover{background:var(--aqua-deep);transform:translateY(-3px)}
+.btn i{transition:transform .35s var(--ease)}
+.btn:hover i.fa-arrow-right,.btn:hover i.fa-arrow-up-right-from-square{transform:translateX(3px)}
+
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s var(--ease),box-shadow .4s var(--ease),padding .4s var(--ease);padding:1.1rem 0}
+.nav.scrolled{background:rgba(11,26,41,.92);backdrop-filter:blur(10px);box-shadow:0 8px 30px -12px rgba(0,0,0,.4);padding:.65rem 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.7rem;color:#fff;font-family:var(--display);font-weight:800;font-size:1.2rem;letter-spacing:-.01em}
+.logo-mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--aqua);color:var(--night);font-size:1.05rem;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)}
+.logo small{display:block;font-family:var(--body);font-weight:500;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+.nav-links{display:flex;align-items:center;gap:1.9rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.85);font-weight:600;font-size:.95rem;position:relative;padding:.3rem 0;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover{color:#fff}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav .btn{padding:.7rem 1.2rem;font-size:.92rem}
+.burger{display:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff;font-size:1.2rem}
+.mobile-menu{position:fixed;inset:0;z-index:60;background:var(--night);display:flex;flex-direction:column;padding:1.2rem 6vw 2rem;transform:translateY(-100%);transition:transform .5s var(--ease);visibility:hidden}
+.mobile-menu.open{transform:none;visibility:visible}
+.mobile-menu .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
+.mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.mobile-menu ul a{display:flex;align-items:center;gap:1rem;color:#fff;font-family:var(--display);font-size:1.7rem;font-weight:700;padding:.7rem 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mobile-menu ul a i{color:var(--aqua);font-size:1.1rem;width:24px}
+.mobile-menu .btn{width:100%;margin-top:1.5rem}
+
+/* ---------- HERO (far / mid / close) ---------- */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;color:#fff;background:var(--night);overflow:hidden}
+.hero-far{position:absolute;inset:0;z-index:0}
+.hero-far img{width:100%;height:100%;object-fit:cover;object-position:center 60%;image-rendering:auto;animation:heroIn 1.8s var(--ease) both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+.hero-far::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(11,26,41,.9) 0%,rgba(11,26,41,.72) 36%,rgba(11,26,41,.2) 62%,rgba(11,26,41,.1) 100%),
+  linear-gradient(0deg,rgba(11,26,41,.85) 0%,transparent 35%)}
+.hero-mid{position:relative;z-index:2;flex:1;display:flex;align-items:center;padding:8rem 0 4.5rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:3rem;align-items:center}
+.hero-copy{max-width:640px}
+.hero-tag{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);padding:.45rem 1rem .45rem .5rem;border-radius:999px;font-size:.88rem;font-weight:600;margin-bottom:1.5rem}
+.hero-tag span{background:var(--amber);color:var(--night);border-radius:999px;padding:.15rem .6rem;font-weight:700;font-size:.78rem}
+.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);font-weight:800;margin-bottom:1.3rem}
+.hero h1 em{font-style:normal;color:var(--aqua);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.12em;background:var(--amber);border-radius:4px;transform:scaleX(0);transform-origin:left;animation:line 1s .9s var(--ease) forwards}
+@keyframes line{to{transform:scaleX(1)}}
+.hero p.sub{font-size:1.15rem;color:rgba(255,255,255,.82);max-width:48ch;margin-bottom:2rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-loc{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1.4rem;font-size:.93rem;color:rgba(255,255,255,.75)}
+.hero-loc i{color:var(--amber);margin-right:.4rem}
+
+/* the ledge the hero card stands on */
+.ledge{position:relative;z-index:3}
+.ledge-coping{height:18px;background:#f1e9dc;border-top:3px solid var(--aqua);box-shadow:0 6px 12px -6px rgba(11,26,41,.25)}
+.ledge-deck{background:var(--deck);padding:1.6rem 0 2.2rem}
+.facts{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.fact{display:flex;align-items:center;gap:.8rem;color:var(--ink)}
+.fact i{width:44px;height:44px;flex:none;border-radius:14px;display:grid;place-items:center;background:var(--white);color:var(--aqua-deep);box-shadow:var(--shadow-close);font-size:1.05rem;transition:transform .35s var(--ease),background .35s,color .35s}
+.fact:hover i{transform:translateY(-4px) rotate(-6deg);background:var(--aqua);color:var(--night)}
+.fact b{display:block;font-family:var(--display);font-size:1.15rem;line-height:1.1}
+.fact span{font-size:.82rem;color:var(--muted)}
+
+/* close layer: booking ticket standing on the coping */
+.ticket{position:relative;z-index:4;width:100%;background:var(--white);color:var(--ink);border-radius:var(--radius);padding:1.5rem 1.5rem 1.4rem;box-shadow:var(--shadow-far);animation:rise 1s .5s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+.ticket::after{content:"";position:absolute;left:12%;right:12%;bottom:-14px;height:14px;background:radial-gradient(ellipse at center,rgba(0,0,0,.28),transparent 70%);filter:blur(2px)}
+.ticket-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem}
+.price{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1}
+.price small{font-family:var(--body);font-size:.95rem;font-weight:600;color:var(--muted)}
+.stars{display:flex;align-items:center;gap:.35rem;font-weight:700;font-size:.92rem;background:var(--aqua-soft);padding:.35rem .7rem;border-radius:999px}
+.stars i{color:var(--amber-deep)}
+.ticket ul{list-style:none;display:grid;gap:.55rem;margin-bottom:1.2rem;font-size:.93rem}
+.ticket li{display:flex;gap:.65rem;align-items:center}
+.ticket li i{color:var(--aqua-deep);width:18px;text-align:center}
+.ticket .btn{width:100%}
+.ticket .note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:.7rem}
+.ticket .note a{color:var(--aqua-deep);font-weight:700;border-bottom:1px dashed currentColor}
+
+/* ---------- POOL SECTION ---------- */
+.pool{padding:7rem 0 6rem}
+.pool-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:4rem;align-items:center}
+.pool-stage{position:relative;padding-bottom:3rem}
+.pool-stage .far{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-far);aspect-ratio:3/2}
+.pool-stage .far img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.pool-stage:hover .far img{transform:scale(1.04)}
+.pool-stage .mid{position:absolute;left:-1.5rem;bottom:0;background:var(--night);color:#fff;border-radius:18px;padding:1.2rem 1.4rem;box-shadow:var(--shadow-mid);display:flex;gap:1.6rem}
+.pool-stage .mid div{text-align:left}
+.pool-stage .mid b{display:block;font-family:var(--display);font-size:1.7rem;color:var(--aqua);line-height:1}
+.pool-stage .mid span{font-size:.78rem;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.1em}
+.pool-stage .close{position:absolute;right:-1rem;top:-1.3rem;background:var(--amber);color:var(--night);font-weight:700;font-size:.88rem;padding:.6rem 1rem;border-radius:999px;box-shadow:var(--shadow-close);display:flex;align-items:center;gap:.5rem;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.pool-copy h2{margin-bottom:1.1rem}
+.pool-copy .lead{margin-bottom:1.8rem}
+.checks{list-style:none;display:grid;gap:.85rem}
+.checks li{display:flex;gap:.9rem;align-items:flex-start}
+.checks i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--aqua-soft);color:var(--aqua-deep);font-size:.8rem;margin-top:.1rem}
+
+/* ---------- TOUR (cards standing on a deck slab) ---------- */
+.tour{padding:6rem 0 0;background:var(--white)}
+.tour-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.tour-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;align-items:start;position:relative;z-index:2}
+.spot{cursor:zoom-in;text-align:left;display:block;width:100%}
+.spot-img{border-radius:var(--radius) var(--radius) 8px 8px;overflow:hidden;box-shadow:var(--shadow-mid);position:relative;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.spot .spot-img{aspect-ratio:4/4.6;background:var(--deck)}
+.spot-img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.spot-img .zoom{position:absolute;top:1rem;right:1rem;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--night);opacity:0;transform:scale(.7);transition:all .35s var(--ease)}
+.spot:hover .spot-img,.spot:focus-visible .spot-img{transform:translateY(-10px);box-shadow:var(--shadow-far)}
+.spot:hover .spot-img img{transform:scale(1.06)}
+.spot:hover .zoom,.spot:focus-visible .zoom{opacity:1;transform:scale(1)}
+.spot-cap{padding:1.1rem .3rem 0}
+.spot-cap h3{font-size:1.3rem;display:flex;align-items:center;gap:.6rem;margin-bottom:.25rem}
+.spot-cap h3 i{color:var(--terra);font-size:1rem}
+.spot-cap p{font-size:.93rem;color:var(--muted)}
+.slab{margin-top:-6.5rem;padding-top:9rem;padding-bottom:4.5rem;background:var(--deck);position:relative}
+.slab::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(180deg,rgba(0,0,0,.06),transparent)}
+.slab-note{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;text-align:center;color:var(--muted);font-size:.95rem}
+.slab-note b{color:var(--ink)}
+
+/* ---------- AMENITIES ---------- */
+.amen{padding:6.5rem 0}
+.amen-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.8rem}
+.am{background:var(--white);border-radius:18px;padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;box-shadow:0 1px 0 rgba(0,0,0,.04);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.am:hover{transform:translateY(-6px);box-shadow:var(--shadow-mid)}
+.am i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.15rem;background:var(--aqua-soft);color:var(--aqua-deep);transition:background .35s,color .35s,transform .35s var(--ease)}
+.am:hover i{background:var(--night);color:var(--amber);transform:rotate(-8deg)}
+.am.warm i{background:#fbe8d7;color:var(--terra)}
+.am b{font-weight:700;font-size:1rem;line-height:1.3}
+.am span{font-size:.86rem;color:var(--muted);margin-top:-.5rem}
+
+/* ---------- BOOK / ESTIMATOR ---------- */
+.book{padding:6.5rem 0;background:var(--night);color:#fff;overflow:hidden}
+.book::before{content:"";position:absolute;left:0;right:0;top:0;height:26px}
+.book-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:4rem;align-items:start;position:relative}
+.book .eyebrow{color:var(--aqua)}
+.book h2{margin-bottom:1rem}
+.book .lead{color:rgba(255,255,255,.72);margin-bottom:2rem}
+.steps{list-style:none;display:grid;gap:1.2rem;counter-reset:s}
+.steps li{display:flex;gap:1rem;align-items:flex-start;counter-increment:s}
+.steps li::before{content:counter(s);flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(51,201,193,.15);color:var(--aqua);font-weight:800;font-family:var(--display)}
+.steps b{display:block}
+.steps span{color:rgba(255,255,255,.65);font-size:.93rem}
+.cancel{margin-top:2rem;display:flex;gap:.9rem;align-items:center;padding:1rem 1.2rem;border:1px dashed rgba(255,255,255,.25);border-radius:16px;font-size:.93rem;color:rgba(255,255,255,.85)}
+.cancel i{color:var(--amber);font-size:1.3rem}
+.calc{background:var(--white);color:var(--ink);border-radius:var(--radius);padding:2rem;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);position:relative}
+.calc h3{font-size:1.5rem;margin-bottom:.3rem}
+.calc > p{color:var(--muted);font-size:.92rem;margin-bottom:1.5rem}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-top:1px solid #eee6d9}
+.row label,.row .lbl{font-weight:600;display:flex;align-items:center;gap:.7rem}
+.row .lbl i,.row label i{color:var(--aqua-deep);width:20px;text-align:center}
+.row small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
+.stepper{display:flex;align-items:center;background:var(--sand);border-radius:999px;padding:.25rem}
+.stepper button{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;transition:background .25s,color .25s}
+.stepper button:hover{background:var(--night);color:#fff}
+.stepper button:disabled{opacity:.3;pointer-events:none}
+.stepper output{min-width:44px;text-align:center;font-weight:700}
+.toggle{position:relative;width:52px;height:30px;flex:none}
+.toggle input{position:absolute;opacity:0;inset:0;cursor:pointer;z-index:2;margin:0}
+.toggle span{position:absolute;inset:0;border-radius:999px;background:#d9d2c5;transition:background .3s}
+.toggle span::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:transform .3s var(--ease)}
+.toggle input:checked + span{background:var(--aqua-deep)}
+.toggle input:checked + span::after{transform:translateX(22px)}
+.toggle input:focus-visible + span{outline:3px solid var(--amber);outline-offset:2px}
+.total{margin-top:.8rem;padding:1.2rem 1.3rem;background:var(--night);color:#fff;border-radius:16px;display:flex;justify-content:space-between;align-items:center}
+.total span{font-size:.85rem;color:rgba(255,255,255,.7)}
+.total b{font-family:var(--display);font-size:2rem;color:var(--amber);transition:transform .3s var(--ease)}
+.total b.bump{transform:scale(1.12)}
+.calc .btn{width:100%;margin-top:1rem}
+.fine{font-size:.78rem;color:var(--muted);text-align:center;margin-top:.8rem}
+
+/* ---------- REVIEWS ---------- */
+.reviews{padding:6.5rem 0}
+.rev-head{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;margin-bottom:3rem}
+.score{width:170px;height:170px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:var(--shadow-mid);position:relative}
+.score::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px dashed var(--aqua);animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.score b{font-family:var(--display);font-size:3.3rem;line-height:1;color:var(--amber)}
+.score span{font-size:.8rem;color:rgba(255,255,255,.75);display:block}
+.score .st{color:var(--amber);font-size:.75rem;letter-spacing:2px;margin:.2rem 0}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.rev{background:var(--white);border-radius:18px;padding:1.6rem;display:flex;flex-direction:column;gap:1rem;transition:transform .4s var(--ease),box-shadow .4s var(--ease);border-bottom:4px solid transparent}
+.rev:hover{transform:translateY(-6px);box-shadow:var(--shadow-mid);border-bottom-color:var(--aqua)}
+.rev .st{color:var(--amber-deep);font-size:.8rem;letter-spacing:2px}
+.rev p{font-size:.98rem;flex:1}
+.rev p.q{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.35}
+.who{display:flex;align-items:center;gap:.8rem}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--night);font-family:var(--display)}
+.who b{display:block;font-size:.95rem}
+.who span{font-size:.8rem;color:var(--muted)}
+
+/* ---------- HOST + RULES ---------- */
+.host{padding:0 0 6.5rem}
+.host-card{display:grid;grid-template-columns:1fr 1.3fr;border-radius:28px;overflow:hidden;background:var(--white);box-shadow:var(--shadow-mid)}
+.host-side{background:var(--aqua);padding:2.6rem;display:flex;flex-direction:column;gap:1.3rem;position:relative}
+.host-side::after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px}
+.host-id{display:flex;align-items:center;gap:1rem}
+.host-id img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:var(--shadow-close);background:var(--night)}
+.host-id h3{font-size:1.7rem}
+.host-id span{font-size:.88rem;font-weight:600;color:var(--night);opacity:.75}
+.host-side ul{list-style:none;display:grid;gap:.7rem;font-weight:600;margin-bottom:1.5rem}
+.host-side li{display:flex;gap:.7rem;align-items:center}
+.host-side li i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(11,26,41,.12)}
+.rules{padding:2.6rem}
+.rules h3{font-size:1.6rem;margin-bottom:.4rem}
+.rules > p{color:var(--muted);margin-bottom:1.5rem;font-size:.95rem}
+.rule-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.6rem}
+.rule-list li{display:flex;gap:.75rem;font-size:.94rem;align-items:flex-start}
+.rule-list i{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:.8rem;margin-top:.05rem}
+.rule-list .yes i{background:var(--aqua-soft);color:var(--aqua-deep)}
+.rule-list .no i{background:#fbe2d8;color:var(--terra)}
+
+/* ---------- FINAL CTA ---------- */
+.final{position:relative;color:#fff;text-align:center;overflow:hidden}
+.final-body{background:var(--night);padding:5.5rem 0;position:relative}
+.final-body::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 50% 120%,rgba(51,201,193,.35),transparent 70%)}
+.final-body .wrap{position:relative}
+.final h2{font-size:clamp(2.2rem,5vw,4rem);max-width:15ch;margin:0 auto 1rem}
+.final h2 span{color:var(--aqua)}
+.final p{color:rgba(255,255,255,.75);max-width:52ch;margin:0 auto 2.2rem}
+.final .hero-ctas{justify-content:center}
+.final-strip{margin-top:2.6rem;display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem}
+.final-strip span{border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;color:rgba(255,255,255,.85);display:flex;gap:.5rem;align-items:center}
+.final-strip i{color:var(--amber)}
+
+/* ---------- FOOTER ---------- */
+footer{background:#07121d;color:rgba(255,255,255,.7);padding:4rem 0 1.6rem;font-size:.93rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot p{margin-top:1rem;max-width:36ch}
+.foot h4{color:#fff;font-family:var(--display);font-size:1.05rem;margin-bottom:1rem}
+.foot ul{list-style:none;display:grid;gap:.6rem}
+.foot a{transition:color .3s}
+.foot a:hover{color:var(--aqua)}
+.foot li i{color:var(--aqua);width:20px;margin-right:.4rem}
+.copy{text-align:center;padding-top:1.6rem;font-size:.85rem}
+
+/* ---------- LIGHTBOX ---------- */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(7,18,29,.94);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{width:min(1100px,90vw);text-align:center}
+.lb img{width:100%;max-height:78vh;object-fit:contain;border-radius:14px;transform:scale(.96);transition:transform .45s var(--ease),opacity .3s}
+.lb.open img{transform:none}
+.lb figcaption{color:#fff;margin-top:1rem;font-weight:600}
+.lb figcaption span{color:rgba(255,255,255,.55);font-weight:500;margin-left:.5rem}
+.lb-btn{position:absolute;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:1.2rem;display:grid;place-items:center;transition:background .3s}
+.lb-btn:hover{background:var(--aqua);color:var(--night)}
+.lb-close{top:1.4rem;right:1.4rem}
+.lb-prev{left:1.4rem;top:50%;transform:translateY(-50%)}
+.lb-next{right:1.4rem;top:50%;transform:translateY(-50%)}
+
+/* mobile sticky book bar */
+.mbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1100px){
+  .facts{grid-template-columns:repeat(3,1fr);row-gap:1.4rem}
+  .amen-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:980px){
+  .nav-links,.nav .btn{display:none}
+  .burger{display:grid;place-items:center}
+  .hero-mid{padding:7.5rem 0 3rem}
+  .hero-grid{grid-template-columns:1fr;gap:2.5rem}
+  .ticket{max-width:440px}
+  .pool-grid,.book-grid{grid-template-columns:1fr;gap:3rem}
+  .pool-stage .mid{left:1rem}
+  .pool-stage .close{right:1rem}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .host-card{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  body{font-size:16px}
+  .facts{grid-template-columns:1fr 1fr}
+  .tour-row{grid-template-columns:1fr;gap:2.2rem}
+  .spot .spot-img{aspect-ratio:4/3}
+  .tour{padding-top:4.5rem}
+  .tour-head{margin-bottom:2rem}
+  .tour-row{gap:1.6rem;padding-bottom:3rem}
+  .spot-img{border-radius:18px 18px 0 0;box-shadow:none}
+  .spot:hover .spot-img,.spot:focus-visible .spot-img{transform:none;box-shadow:none}
+  .spot{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-mid);background:var(--deck)}
+  .spot-cap{padding:1rem 1.2rem 1.2rem}
+  .spot-cap h3{font-size:1.2rem}
+  .spot .zoom{opacity:1;transform:none;width:38px;height:38px}
+  .slab{margin-top:0;padding:1.6rem 0 2rem}
+  .slab-note{flex-wrap:nowrap;justify-content:flex-start;text-align:left;gap:.9rem;font-size:.93rem}
+  .slab-note > i{flex:none;width:40px;height:40px;border-radius:12px;background:var(--white);display:grid;place-items:center}
+  .amen-grid{grid-template-columns:1fr 1fr}
+  .rev-head{grid-template-columns:1fr;justify-items:center;text-align:center;gap:2rem}
+  .rev-head .lead{margin-inline:auto}
+  .rev-grid{grid-template-columns:1fr}
+  .rule-list{grid-template-columns:1fr}
+  .host-side,.rules{padding:2rem 1.5rem}
+  .calc{padding:1.5rem 1.2rem}
+  .foot{grid-template-columns:1fr;text-align:center}
+  .foot p{margin-inline:auto}
+  .foot .logo{justify-content:center}
+  .pool-stage .mid{gap:1rem;padding:1rem 1.1rem;left:.6rem;right:.6rem;justify-content:space-around}
+  .pool-stage .mid b{font-size:1.35rem}
+  .pool-stage .mid span{font-size:.68rem}
+  .lb-prev,.lb-next{top:auto;bottom:1.4rem;transform:none}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--white);padding:.75rem 4vw;align-items:center;justify-content:space-between;gap:1rem;box-shadow:0 -10px 30px -10px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .45s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar b{font-family:var(--display);font-size:1.4rem}
+  .mbar small{color:var(--muted);font-size:.8rem}
+  .mbar .btn{padding:.8rem 1.2rem}
+  footer{padding-bottom:6rem}
+}
+@media (max-width:420px){
+  .amen-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%}
+  .total b{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Hidden Mid-City Gem home">
+      <span class="logo-mark"><i class="fa-solid fa-water"></i></span>
+      <span>Hidden Mid-City Gem<small>Private pool · Los Angeles</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#pool">The Pool</a></li>
+      <li><a href="#tour">Tour</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#host">Host & Rules</a></li>
+    </ul>
+    <a href="#book" class="btn btn-amber"><i class="fa-regular fa-calendar-check"></i> Book a Swim</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mmenu" aria-hidden="true">
+  <div class="top">
+    <span class="logo"><span class="logo-mark"><i class="fa-solid fa-water"></i></span><span>Hidden Mid-City Gem</span></span>
+    <button class="burger" id="closeMenu" aria-label="Close menu" style="display:grid"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <ul>
+    <li><a href="#pool"><i class="fa-solid fa-person-swimming"></i>The Pool</a></li>
+    <li><a href="#tour"><i class="fa-solid fa-images"></i>Tour</a></li>
+    <li><a href="#amenities"><i class="fa-solid fa-umbrella-beach"></i>Amenities</a></li>
+    <li><a href="#reviews"><i class="fa-solid fa-star"></i>Reviews</a></li>
+    <li><a href="#host"><i class="fa-solid fa-user"></i>Host & Rules</a></li>
+  </ul>
+  <a href="#book" class="btn btn-amber"><i class="fa-regular fa-calendar-check"></i> Book a Swim</a>
+</div>
+
+<main id="top">
+
+<!-- HERO: far (night photo) / mid (copy) / close (ticket on the coping) -->
+<section class="hero">
+  <div class="hero-far">
+    <img src="https://swimply.imgix.net/thumbnails/BfGlBGWVaEzhUseIjO5lXcELNSBHH8JSfQpLv1Co.jpg?auto=format%2Cenhance&w=1400&q=90&sharp=18&usm=12&vib=8" alt="Sunny view of the turquoise freeform pool with the round hot tub in front" fetchpriority="high">
+  </div>
+
+  <div class="hero-mid">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-tag"><span>5.0 ★</span> Loved by 62 guests · Mid-City LA</div>
+        <h1>Your own <em>vintage pool</em> in the middle of the city.</h1>
+        <p class="sub">A mid-century freeform pool with a hot tub, fire pit lounge and a tree swing, all hidden behind one quiet Mid-City backyard. Book it by the hour, just for your crew.</p>
+        <div class="hero-ctas">
+          <a href="#book" class="btn btn-amber">Plan my swim <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#tour" class="btn btn-ghost"><i class="fa-regular fa-images"></i> See the backyard</a>
+        </div>
+        <div class="hero-loc">
+          <span><i class="fa-solid fa-location-dot"></i>Mid-City, Los Angeles</span>
+          <span><i class="fa-solid fa-moon"></i>Lit up for night swims</span>
+        </div>
+      </div>
+      <aside class="ticket" aria-label="Quick booking summary">
+        <div class="ticket-top">
+          <div class="price">$62 <small>/ hour</small></div>
+          <div class="stars"><i class="fa-solid fa-star"></i> 5.0 <span style="font-weight:500;color:var(--muted)">(62)</span></div>
+        </div>
+        <ul>
+          <li><i class="fa-solid fa-users"></i> Up to 30 guests</li>
+          <li><i class="fa-solid fa-hourglass-half"></i> 15 free minutes to set up and pack up</li>
+          <li><i class="fa-solid fa-rotate-left"></i> Full refund up to 2 hours before</li>
+        </ul>
+        <a href="https://swimply.com/pooldetails/25390" target="_blank" rel="noopener" class="btn btn-dark">Check dates on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <p class="note">Want a price first? <a href="#book">Estimate your total</a></p>
+    </aside>
+    </div>
+  </div>
+
+  <div class="ledge">
+    <div class="ledge-coping"></div>
+    <div class="ledge-deck">
+      <div class="wrap facts">
+        <div class="fact rv"><i class="fa-solid fa-ruler-combined"></i><div><b>12 × 30 ft</b><span>Freeform pool</span></div></div>
+        <div class="fact rv d1"><i class="fa-solid fa-arrow-down-up-across-line"></i><div><b>3 to 8 ft</b><span>Shallow end included</span></div></div>
+        <div class="fact rv d2"><i class="fa-solid fa-hot-tub-person"></i><div><b>Hot tub</b><span>Book 48 hrs ahead</span></div></div>
+        <div class="fact rv"><i class="fa-solid fa-restroom"></i><div><b>Private</b><span>Restroom & shower</span></div></div>
+        <div class="fact rv d1"><i class="fa-solid fa-square-parking"></i><div><b>5 cars</b><span>Parking on site</span></div></div>
+        <div class="fact rv d2"><i class="fa-solid fa-bolt"></i><div><b>~1 hour</b><span>Host reply time</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POOL -->
+<section class="pool" id="pool">
+  <div class="wrap pool-grid">
+    <div class="pool-stage rv">
+      <div class="far"><img src="https://swimply.imgix.net/thumbnails/25390-cover18604431211656373619.jpeg?auto=format%2Cenhance&w=1200&q=85&sharp=10" alt="The freeform pool glowing turquoise at night under a big tree and warm string lights" loading="lazy"></div>
+      <div class="mid">
+        <div><b>12×30</b><span>Feet</span></div>
+        <div><b>8 ft</b><span>Deep end</span></div>
+        <div><b>30</b><span>Guests max</span></div>
+      </div>
+      <div class="close"><i class="fa-solid fa-temperature-arrow-up"></i> Heating on request</div>
+    </div>
+    <div class="pool-copy rv d1">
+      <span class="eyebrow"><i class="fa-solid fa-person-swimming"></i> The pool</span>
+      <h2>A classic LA pool, freshly redone.</h2>
+      <p class="lead">This vintage mid-century freeform pool was recently replastered and retiled. It has a gentle shallow area for the kids, a deep end for real swimming, and a hot tub right at the edge.</p>
+      <ul class="checks">
+        <li><i class="fa-solid fa-check"></i><span><b>Private for your group.</b> Nobody else books the yard while you are here.</span></li>
+        <li><i class="fa-solid fa-check"></i><span><b>Sun and shade.</b> Great afternoon sunlight plus umbrellas when you need a break.</span></li>
+        <li><i class="fa-solid fa-check"></i><span><b>Built for nights.</b> String lights, globe lamps and a glowing pool after sunset.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TOUR: three cards standing on the deck slab -->
+<section class="tour" id="tour">
+  <div class="wrap">
+    <div class="tour-head">
+      <div class="rv">
+        <span class="eyebrow"><i class="fa-solid fa-images"></i> Walk the backyard</span>
+        <h2>Three spots you'll love.</h2>
+      </div>
+      <p class="lead rv d1">Tap any photo to see it full size. The exact address is shared once your booking is confirmed.</p>
+    </div>
+    <div class="tour-row">
+      <button class="spot rv" data-index="2" aria-label="Open photo: Shaded deck">
+        <div class="spot-img"><img src="https://swimply.imgix.net/thumbnails/Wj47IkU8e7S1EZuFNg419kk8hfQIupJb6bNPqq7g.jpg?auto=compress%2Cformat&w=900&q=75" alt="Pool deck with blue umbrellas, lounge chairs and a garden wall" loading="lazy"><span class="zoom"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="spot-cap"><h3><i class="fa-solid fa-umbrella-beach"></i>The shaded deck</h3><p>Umbrellas, loungers and floats ready around the water.</p></div>
+      </button>
+      <button class="spot rv d1" data-index="4" aria-label="Open photo: Hot tub corner">
+        <div class="spot-img"><img src="https://swimply.imgix.net/thumbnails/3pjYpZhWwafNoMBmaOhL5qUeTGjUdoZHLRErO8ma.jpg?auto=compress%2Cformat&w=900&q=75" alt="Bubbling hot tub with vintage mosaic tile and two retro patio chairs" loading="lazy"><span class="zoom"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="spot-cap"><h3><i class="fa-solid fa-hot-tub-person"></i>The hot tub corner</h3><p>Original mosaic tile and retro chairs for a warm soak.</p></div>
+      </button>
+      <button class="spot rv d2" data-index="3" aria-label="Open photo: Garden edge">
+        <div class="spot-img"><img src="https://swimply.imgix.net/thumbnails/mINHF7GYJxyRLHNCCxDKfH4BCaGev0GOtHeVTS9g.jpg?auto=compress%2Cformat&w=900&q=75" alt="Close view of the pool's curved edge with potted succulents and globe lights" loading="lazy"><span class="zoom"><i class="fa-solid fa-expand"></i></span></div>
+        <div class="spot-cap"><h3><i class="fa-solid fa-seedling"></i>The garden edge</h3><p>Potted plants, globe lamps and calm turquoise water.</p></div>
+      </button>
+    </div>
+  </div>
+  <div class="slab">
+    <div class="wrap slab-note rv">
+      <i class="fa-solid fa-camera" style="color:var(--terra)"></i>
+      <span><b>Plus:</b> fire pit lounge, party tables, a new Weber grill and a Bertoia chair tree swing.</span>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="amen" id="amenities">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow"><i class="fa-solid fa-umbrella-beach"></i> What's included</span>
+      <h2>Everything for a full pool day.</h2>
+    </div>
+    <div class="amen-grid">
+      <div class="am rv"><i class="fa-solid fa-fire"></i><b>Fire pit lounge</b><span>Extra seating for evenings</span></div>
+      <div class="am rv d1"><i class="fa-solid fa-chair"></i><b>Tree swing</b><span>A Bertoia chair hung from the tree</span></div>
+      <div class="am rv d2"><i class="fa-solid fa-table"></i><b>Party tables</b><span>Large table plus an ice chest</span></div>
+      <div class="am rv d3"><i class="fa-solid fa-music"></i><b>Speakers</b><span>Bring your own playlist</span></div>
+      <div class="am rv"><i class="fa-solid fa-shirt"></i><b>Changing area</b><span>Private space to get ready</span></div>
+      <div class="am rv d1"><i class="fa-solid fa-shower"></i><b>Outdoor shower</b><span>Quick rinse before you swim</span></div>
+      <div class="am rv d2"><i class="fa-solid fa-toilet"></i><b>Dedicated restroom</b><span>A real plumbed toilet</span></div>
+      <div class="am rv d3"><i class="fa-solid fa-wifi"></i><b>WiFi</b><span>Stay connected poolside</span></div>
+      <div class="am rv"><i class="fa-solid fa-lightbulb"></i><b>Night lighting</b><span>Swim after sunset</span></div>
+      <div class="am rv d1"><i class="fa-solid fa-cloud-sun"></i><b>Sun and shade</b><span>Pick your spot all day</span></div>
+      <div class="am warm rv d2"><i class="fa-solid fa-burger"></i><b>Weber grill</b><span>Add on for $20</span></div>
+      <div class="am warm rv d3"><i class="fa-solid fa-temperature-high"></i><b>Heated pool</b><span>Add on for $65</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <span class="eyebrow"><i class="fa-regular fa-calendar-check"></i> Book your swim</span>
+      <h2>Know your total before you book.</h2>
+      <p class="lead">Pick your hours and extras to see an estimate, then finish your booking on Swimply in a couple of taps.</p>
+      <ol class="steps">
+        <li><div><b>Build your swim</b><span>Choose hours, guests and add ons here.</span></div></li>
+        <li><div><b>Pick a date on Swimply</b><span>See live availability and book securely.</span></div></li>
+        <li><div><b>Get the address and swim</b><span>MK shares the details and checks you in.</span></div></li>
+      </ol>
+      <div class="cancel"><i class="fa-solid fa-shield-heart"></i><span><b>Flexible cancellation.</b> Cancel 2 hours or more before your booking for a full refund.</span></div>
+    </div>
+
+    <div class="calc rv d1" aria-live="polite">
+      <h3>Swim estimator</h3>
+      <p>$62 per hour. Heating and hot tub need 48 hours notice.</p>
+
+      <div class="row">
+        <span class="lbl"><i class="fa-regular fa-clock"></i><span>Hours<small>Plus 15 free min each side</small></span></span>
+        <div class="stepper"><button type="button" data-step="hours" data-dir="-1" aria-label="Fewer hours"><i class="fa-solid fa-minus"></i></button><output id="hours">3</output><button type="button" data-step="hours" data-dir="1" aria-label="More hours"><i class="fa-solid fa-plus"></i></button></div>
+      </div>
+      <div class="row">
+        <span class="lbl"><i class="fa-solid fa-users"></i><span>Guests<small>Up to 30</small></span></span>
+        <div class="stepper"><button type="button" data-step="guests" data-dir="-1" aria-label="Fewer guests"><i class="fa-solid fa-minus"></i></button><output id="guests">6</output><button type="button" data-step="guests" data-dir="1" aria-label="More guests"><i class="fa-solid fa-plus"></i></button></div>
+      </div>
+      <div class="row">
+        <label for="heat"><i class="fa-solid fa-temperature-high"></i><span>Heated pool<small>$65 · 48 hrs notice</small></span></label>
+        <span class="toggle"><input type="checkbox" id="heat" data-price="65"><span></span></span>
+      </div>
+      <div class="row">
+        <label for="tub"><i class="fa-solid fa-hot-tub-person"></i><span>Hot tub<small>Price set by host · 48 hrs notice</small></span></label>
+        <span class="toggle"><input type="checkbox" id="tub" data-price="0"><span></span></span>
+      </div>
+      <div class="row">
+        <label for="grill"><i class="fa-solid fa-burger"></i><span>Weber grill<small>$20</small></span></label>
+        <span class="toggle"><input type="checkbox" id="grill" data-price="20"><span></span></span>
+      </div>
+      <div class="row">
+        <span class="lbl"><i class="fa-solid fa-rug"></i><span>Towels<small>$2 each</small></span></span>
+        <div class="stepper"><button type="button" data-step="towels" data-dir="-1" aria-label="Fewer towels"><i class="fa-solid fa-minus"></i></button><output id="towels">0</output><button type="button" data-step="towels" data-dir="1" aria-label="More towels"><i class="fa-solid fa-plus"></i></button></div>
+      </div>
+
+      <div class="total"><div><span>Estimated total</span><div id="breakdown" style="font-size:.8rem;color:rgba(255,255,255,.6)">3 hrs × $62</div></div><b id="total">$186</b></div>
+      <a href="https://swimply.com/pooldetails/25390" target="_blank" rel="noopener" class="btn btn-amber">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <p class="fine" id="fine">Estimate only. Final price, taxes and service fees are shown on Swimply.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rev-head">
+      <div class="score rv"><div><b>5.0</b><div class="st">★★★★★</div><span>62 reviews</span></div></div>
+      <div class="rv d1">
+        <span class="eyebrow"><i class="fa-solid fa-star"></i> Guest reviews</span>
+        <h2>Every recent guest wants to come back.</h2>
+        <p class="lead">Birthdays, family hangouts and parties with friends. Here's what guests say about the pool and their host.</p>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv">
+        <div class="st">★★★★★</div>
+        <p class="q">“MK did everything to make us feel comfortable, definitely coming back!”</p>
+        <div class="who"><span class="av" style="background:var(--aqua)">A</span><div><b>Alex</b><span>Family hangout</span></div></div>
+      </article>
+      <article class="rev rv d1">
+        <div class="st">★★★★★</div>
+        <p>Kasi found the host amazing and accommodating, and plans to book again.</p>
+        <div class="who"><span class="av" style="background:var(--amber)">K</span><div><b>Kasi</b><span>Party</span></div></div>
+      </article>
+      <article class="rev rv d2">
+        <div class="st">★★★★★</div>
+        <p>Shreya hosted a birthday party here and loved how spacious the backyard is.</p>
+        <div class="who"><span class="av" style="background:#f3b9a1">S</span><div><b>Shreya</b><span>Birthday party</span></div></div>
+      </article>
+      <article class="rev rv">
+        <div class="st">★★★★★</div>
+        <p>Chloe says the host took great care of the group and the kids had a wonderful time.</p>
+        <div class="who"><span class="av" style="background:#b7e4c7">C</span><div><b>Chloe</b><span>Friends hangout</span></div></div>
+      </article>
+      <article class="rev rv d1">
+        <div class="st">★★★★★</div>
+        <p>Terence calls MK a gracious host with a stunning pool and backyard.</p>
+        <div class="who"><span class="av" style="background:var(--aqua)">T</span><div><b>Terence</b><span>Party</span></div></div>
+      </article>
+      <article class="rev rv d2">
+        <div class="st">★★★★★</div>
+        <p>Arianna found the pool beautiful and refreshing, and is already planning a return.</p>
+        <div class="who"><span class="av" style="background:var(--amber)">A</span><div><b>Arianna</b><span>Party</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOST + RULES -->
+<section class="host" id="host">
+  <div class="wrap">
+    <div class="host-card rv">
+      <div class="host-side">
+        <div class="host-id">
+          <img src="https://swimply.imgix.net/thumbnails/1739550337.jpeg?auto=compress%2Cformat&fit=crop&w=200&h=200&q=70" alt="Host MK" loading="lazy">
+          <div><h3>Meet MK</h3><span>Your host since June 2019</span></div>
+        </div>
+        <ul>
+          <li><i class="fa-solid fa-circle-check"></i> Verified host</li>
+          <li><i class="fa-solid fa-bolt"></i> Usually replies within an hour</li>
+          <li><i class="fa-solid fa-house-user"></i> Home during your visit to check you in</li>
+        </ul>
+        <a href="https://swimply.com/pooldetails/25390" target="_blank" rel="noopener" class="btn btn-dark" style="align-self:flex-start"><i class="fa-regular fa-message"></i> Message MK on Swimply</a>
+      </div>
+      <div class="rules">
+        <h3>Good to know</h3>
+        <p>A few simple rules keep the pool clean and the visit easy for everyone.</p>
+        <ul class="rule-list">
+          <li class="yes"><i class="fa-solid fa-shower"></i><span>Rinse in the outdoor shower before swimming</span></li>
+          <li class="yes"><i class="fa-solid fa-children"></i><span>Kids welcome with supervision, swim diapers for little ones</span></li>
+          <li class="yes"><i class="fa-solid fa-champagne-glasses"></i><span>Parties and alcohol approved case by case, just ask</span></li>
+          <li class="yes"><i class="fa-solid fa-couch"></i><span>Return furniture and toys to their spots</span></li>
+          <li class="no"><i class="fa-solid fa-person-running"></i><span>No running or diving</span></li>
+          <li class="no"><i class="fa-solid fa-wine-glass"></i><span>No glass in or near the pool</span></li>
+          <li class="no"><i class="fa-solid fa-cannabis"></i><span>Not 420 friendly, and no smoking</span></li>
+          <li class="no"><i class="fa-solid fa-volume-xmark"></i><span>No music with violent lyrics</span></li>
+          <li class="yes"><i class="fa-solid fa-eye"></i><span>Private yard, visible to neighbors and the main house</span></li>
+          <li class="yes"><i class="fa-solid fa-video"></i><span>A security camera faces the pool area</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="final-body">
+    <div class="wrap rv">
+      <span class="eyebrow" style="color:var(--amber)"><i class="fa-solid fa-sun"></i> Your swim is waiting</span>
+      <h2>Swap the city heat for <span>turquoise water.</span></h2>
+      <p>Grab a date for your birthday, family day or a slow evening by the fire pit. It takes a minute to book.</p>
+      <div class="hero-ctas">
+        <a href="https://swimply.com/pooldetails/25390" target="_blank" rel="noopener" class="btn btn-amber">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="#book" class="btn btn-ghost"><i class="fa-solid fa-calculator"></i> Estimate my total</a>
+      </div>
+      <div class="final-strip">
+        <span><i class="fa-solid fa-dollar-sign"></i> $62 per hour</span>
+        <span><i class="fa-solid fa-users"></i> Up to 30 guests</span>
+        <span><i class="fa-solid fa-star"></i> 5.0 from 62 reviews</span>
+        <span><i class="fa-solid fa-rotate-left"></i> Free cancellation up to 2 hrs before</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><i class="fa-solid fa-water"></i></span><span>Hidden Mid-City Gem<small>Private pool · Los Angeles</small></span></a>
+        <p>A vintage mid-century pool, hot tub and garden lounge for private hourly rental in Mid-City, Los Angeles.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#pool">The Pool</a></li>
+          <li><a href="#tour">Backyard Tour</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#book">Book a Swim</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>Mid-City, Los Angeles, CA</li>
+          <li><i class="fa-regular fa-envelope"></i>Address shared after booking</li>
+          <li><i class="fa-regular fa-message"></i><a href="https://swimply.com/pooldetails/25390" target="_blank" rel="noopener">Message the host</a></li>
+          <li><i class="fa-regular fa-clock"></i>Replies within an hour</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr"></span> Hidden Mid-City Gem. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Mobile sticky booking bar -->
+<div class="mbar" id="mbar">
+  <div><b>$62</b> <small>/ hour · ★ 5.0</small></div>
+  <a href="#book" class="btn btn-amber">Book a Swim</a>
+</div>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<script>
+(function(){
+  const base='https://swimply.imgix.net/thumbnails/';
+  const q='?auto=format%2Cenhance&w=1400&q=88&sharp=12';
+  const photos=[
+    ['BfGlBGWVaEzhUseIjO5lXcELNSBHH8JSfQpLv1Co.jpg','Pool and hot tub in the sun'],
+    ['25390-cover18604431211656373619.jpeg','The pool at night'],
+    ['Wj47IkU8e7S1EZuFNg419kk8hfQIupJb6bNPqq7g.jpg','The shaded deck'],
+    ['mINHF7GYJxyRLHNCCxDKfH4BCaGev0GOtHeVTS9g.jpg','The garden edge'],
+    ['3pjYpZhWwafNoMBmaOhL5qUeTGjUdoZHLRErO8ma.jpg','The hot tub corner']
+  ];
+
+  /* nav state + mobile bar */
+  const nav=document.getElementById('nav'), mbar=document.getElementById('mbar'), book=document.getElementById('book');
+  const onScroll=()=>{
+    nav.classList.toggle('scrolled',scrollY>40);
+    const r=book.getBoundingClientRect();
+    const inBook=r.top<innerHeight && r.bottom>0;
+    mbar.classList.toggle('show',scrollY>innerHeight*.7 && !inBook);
+  };
+  addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  /* mobile menu */
+  const menu=document.getElementById('mmenu'), burger=document.getElementById('burger');
+  const setMenu=open=>{menu.classList.toggle('open',open);menu.setAttribute('aria-hidden',!open);burger.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':''};
+  burger.onclick=()=>setMenu(true);
+  document.getElementById('closeMenu').onclick=()=>setMenu(false);
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+
+  /* reveal on scroll */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  /* estimator */
+  const state={hours:3,guests:6,towels:0}, lim={hours:[1,12],guests:[1,30],towels:[0,30]}, RATE=62;
+  const totalEl=document.getElementById('total'), bd=document.getElementById('breakdown'), fine=document.getElementById('fine');
+  function render(){
+    for(const k in state){
+      document.getElementById(k).textContent=state[k];
+      document.querySelector(`[data-step="${k}"][data-dir="-1"]`).disabled=state[k]<=lim[k][0];
+      document.querySelector(`[data-step="${k}"][data-dir="1"]`).disabled=state[k]>=lim[k][1];
+    }
+    let t=state.hours*RATE, parts=[`${state.hours} hr${state.hours>1?'s':''} × $62`];
+    document.querySelectorAll('.calc input[type=checkbox]').forEach(c=>{if(c.checked&&+c.dataset.price){t+=+c.dataset.price;parts.push(c.closest('.row').querySelector('label span').firstChild.textContent.trim())}});
+    if(state.towels){t+=state.towels*2;parts.push(`${state.towels} towel${state.towels>1?'s':''}`)}
+    bd.textContent=parts.join(' + ');
+    totalEl.textContent='$'+t.toLocaleString();
+    totalEl.classList.remove('bump');void totalEl.offsetWidth;totalEl.classList.add('bump');
+    fine.textContent=document.getElementById('tub').checked
+      ? 'Hot tub price is confirmed by the host on Swimply. Estimate only; fees shown at checkout.'
+      : 'Estimate only. Final price, taxes and service fees are shown on Swimply.';
+  }
+  document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
+    const k=b.dataset.step;state[k]=Math.min(lim[k][1],Math.max(lim[k][0],state[k]+ +b.dataset.dir));render();
+  }));
+  document.querySelectorAll('.calc input[type=checkbox]').forEach(c=>c.addEventListener('change',render));
+  render();
+
+  /* lightbox */
+  const lb=document.getElementById('lb'), img=document.getElementById('lbImg'), cap=document.getElementById('lbCap');
+  let idx=0, lastFocus=null;
+  const show=i=>{idx=(i+photos.length)%photos.length;img.style.opacity=0;
+    setTimeout(()=>{img.src=base+photos[idx][0]+q;img.alt=photos[idx][1];cap.innerHTML=`${photos[idx][1]}<span>${idx+1} / ${photos.length}</span>`;img.onload=()=>img.style.opacity=1},150)};
+  const open=i=>{lastFocus=document.activeElement;show(i);lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus()};
+  const close=()=>{lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()};
+  document.querySelectorAll('.spot').forEach(s=>s.addEventListener('click',()=>open(+s.dataset.index)));
+  document.getElementById('lbClose').onclick=close;
+  document.getElementById('lbPrev').onclick=()=>show(idx-1);
+  document.getElementById('lbNext').onclick=()=>show(idx+1);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  addEventListener('keydown',e=>{
+    if(e.key==='Escape'){close();setMenu(false)}
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='ArrowRight')show(idx+1);
+    if(e.key==='ArrowLeft')show(idx-1);
+  });
+  let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+  lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(idx+(dx<0?1:-1))});
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
